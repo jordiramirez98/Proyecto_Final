@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="carrito.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- Barra de navegación con logo -->
+   <nav class="header">
+        <div class="logo-container">
+          <img src="imagen/logotipo.webp" alt="Technical Support" class="logo">
+            <div class="title-text">
+                <h1>Technical Support</h1>
+                <p>Servicio especializado en computadores</p>
+            </div>
+        </div>
+
+        <ul class="nav-list">
+            <li><a href="Proyecto_final.html">Inicio</a></li>
+            <li><a href="Servicio.html">Servicio Técnico</a></li>
+            <li><a href="enlinea.html">Soporte en Línea</a></li>
+            <li><a href="byyp.html">Blog & Productos</a></li>
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+        </ul>
+
+        <form class="search-form">
+            <input type="text" placeholder="Buscar...">
+            <button type="submit">🔍</button>
+        </form>
+    </nav>
+    
+
+    <section class="container-compra">
+        <h2>Tus productos:</h2>
+
+        <article class="cards">
+            <h3>Disco Duro 1TB</h3>
+            <p>Precio: $150.000 COP</p>
+            <p>Cantidad: 2</p>
+            <p><strong>Total: $300.000 COP</strong></p>
+        </article>
+        
+
+        <article class="cards">
+            <h3>Tarjeta Madre</h3>
+            <p>Precio: $350.000 COP</p>
+            <p>Cantidad: 1</p>
+            <p><strong>Total: $350.000 COP</strong></p>
+        </article>
+      
+
+        <article class="cards">
+            <h3>Monitor 24" Full HD</h3>
+            <p>Precio: $120.000 COP</p>
+            <p>Cantidad: 1</p>
+            <p><strong>Total: $120.000 COP</strong></p>
+        </article>
+      
+    </section>
+
+    <section class="container-resumen">
+      <h2>Resumen del pedido:</h2>
+      <p>Subtotal: $770.000 COP</p>
+      <p>Envío: $10.000 COP</p>
+      <p>Mas Iva del 19%: $916.300 COP</p>
+      <p><strong>Total a pagar: $926.300 COP</strong></p>
+    </section>
+
+    <!-- Formulario de pago -->
+    <section class="container-pago">
+            
+        <form action="#" method="post">
+            <h2>Datos de Pago</h2>
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" required><br>
+             
+            <label for="direccion">Dirección de Envío:</label>
+            <input type="text" id="direccion" name="direccion" required><br>
+             
+            <label for="telefono">Teléfono de Contacto:</label>
+            <input type="tel" id="telefono" name="telefono" required><br>
+             
+             
+            <label for="metodo">Método de Pago:</label>
+            <select id="metodo" name="metodo" required>
+                <option value="">-- Selecciona un método --</option>
+                <option value="tarjeta">Tarjeta de Crédito/Débito</option>
+                <option value="paypal">PayPal</option>
+                <option value="transferencia">Transferencia Bancaria</option>
+            </select>
+            <br>
+            
+            <label for="comentarios">Comentarios adicionales (Opcional):</label>
+            <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+             <br>
+             
+            <button type="submit" class="btn-pagar">Finalizar Compra</button>
+        </form>
+    </section>
+    
+<!-- Footer -->
+<footer>
+  <p>© 2025 Technical Support - Todos los derechos reservados</p>
+
+  <div class="redes">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">WhatsApp</a>
+  </div>
+
+  <!-- Contenedor sencillo para métodos de pago -->
+  <div class="metodos-pago">
+    <img src="visa.jpg" alt="Visa" />
+    <img src="mastercard.png" alt="Mastercard" />
+    <img src="paypal.png" alt="PayPal" />
+  </div>
+</footer>
+
+ 
+</body>
+</html>

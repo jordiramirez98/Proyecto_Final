@@ -1,0 +1,228 @@
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f9f9f9;
+}
+
+/* Header */
+.header {
+  background: #0d47a1;
+  padding: 15px 30px;
+  border-bottom: 2px solid #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  border-radius: 5%;
+}
+
+.title-text h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.title-text p {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+/* Nav */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 14px;
+}
+
+.nav-list li a:hover{
+color: #333;
+}
+
+/* Buscador */
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-form input {
+  padding: 5px 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.search-form button {
+  background: #fdfdfe;;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background:#78a2d8;;
+}
+
+/* Página de Soporte en Línea */
+.soporte {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.soporte h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.soporte p {
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.contacto-opciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.contacto-opciones .card {
+  background: #f1f1f1;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.contacto-opciones .card:hover {
+  transform: scale(1.05);
+}
+
+.contacto-opciones h3 {
+  margin-bottom: 10px;
+}
+
+/* Botones */
+.btn-intro {
+  display: inline-block;
+  background: #0d47a1;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn-intro:hover {
+  background:#0d47a1;
+}
+
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  position: relative;
+  position: relative;
+  top: 96px;
+}
+
+footer .redes {
+  margin-top: 10px;
+}
+
+footer .redes a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer .redes a:hover {
+  text-decoration: underline;
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .search-form {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .title-text h1 {
+    font-size: 1.2rem;
+  }
+}
+
+
+/* RESPONSIVE DESIGN */
+
+/* Celulares */
+@media (max-width: 600px) {
+  .logo {
+    width: 60px;
+  }
+
+  .title-text h1 {
+    font-size: 1rem;
+  }
+
+  .title-text p {
+    font-size: 0.8rem;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .search-form {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .search-form input {
+    width: 100%;
+  }
+
+  .btn-intro {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}

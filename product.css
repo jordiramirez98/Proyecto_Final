@@ -1,0 +1,497 @@
+/* ===== Estilos generales ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d47a1;
+  color: white;
+  padding: 15px 30px;
+  flex-wrap: wrap;
+  height: 120px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  margin-right: 15px;
+  border-radius: 4%;
+}
+
+.title-text h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.title-text p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Navegación */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* Buscador */
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-form input {
+  width: 220px;  /* ancho de la barra */
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.search-form button {
+  background: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+/* ===== Sección principal ===== */
+.productos {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.productos h2 {
+  font-size: 48px;
+  margin-bottom: 25px;
+  color: #486dbe;
+}
+
+button:hover {
+  background-color: rgb(109, 129, 129);
+  cursor: pointer;
+}
+
+input {
+  width: 6%;
+}
+
+label {
+  font-size: 18px;
+}
+
+/* ===== Imágenes de productos ===== */
+.producto .img1,
+.producto .img2 {
+  max-width: 70%;
+  float: left;
+  margin-left: 10%;
+}
+.producto .img1 { margin-left: -1%; }
+
+.producto .img3,
+.producto .img4,
+.producto .img5,
+.producto .img6,
+.producto .img7,
+.producto .img8,
+.producto .img9,
+.producto .img10 {
+  max-width: 30%;
+  float: left;
+  margin-left: 8%;
+}
+
+/* ===== Tarjetas de producto ===== */
+.producto {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px;
+  box-shadow: -6px 3px 5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;   
+  display: flex;          /* Flexbox para alinear */
+  align-items: center;    /* Centra verticalmente */
+  gap: 20px;              /* Espacio entre imagen y texto */
+}
+
+.producto img {
+  max-width: 25%;         /* Imagen ocupa 30% */
+  height: auto;
+}
+
+.producto .texto {
+  flex: 1;                /* Texto ocupa el espacio restante */
+  margin-left: 0;         /* Quitamos margen innecesario */
+}
+
+.producto h3 {
+  font-size: 28px;
+  color: #547dd4;
+}
+
+.producto p {
+  font-size: 20px;
+  color: #374151;
+}
+
+.producto strong {
+  font-size: 25px;
+  color: #4880c0;
+}
+
+
+/* ===== BOTÓN AGREGAR AL CARRITO ===== */
+.btn-carrito {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #0d47a1;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-carrito:hover {
+  background: #08306b;
+}
+
+/* ===== ESTILOS COMPRA ===== */
+.container-compra,
+.container-resumen {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.container-compra h2,
+.container-resumen h2 {
+  text-align: center;
+  color: #0d47a1;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+/* Tarjetas de productos */
+.cards {
+  background: #f9f9f9;
+  border-left: 6px solid #0d47a1;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  box-shadow: 2px 2px 6px black;
+  transition: transform 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.cards:hover { transform: scale(1.02); }
+
+.cards h3 {
+  margin: 0 0 10px;
+  color: #0d47a1;
+  font-size: 20px;
+}
+
+.cards p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* Resumen del pedido */
+.container-resumen {
+  text-align: center;
+  box-shadow: 2px 2px 6px black;
+  border-left: 6px solid #0d47a1;
+}
+
+.container-resumen p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.container-resumen strong {
+  color: #0d47a1;
+  font-size: 20px;
+}
+
+/* ===== FORMULARIO DE PAGO ===== */
+.container-pago form {
+  background: #f9f9f9;
+  border-left: 6px solid #0d47a1;
+  border-radius: 10px;
+  padding: 15px 20px;
+  box-shadow: 2px 2px 6px black;
+  transition: transform 0.2s ease-in-out;
+  max-width: 59%;
+  margin-left: 19%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.container-pago form h2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #0d47a1;
+}
+
+.container-pago label {
+  font-weight: bold;
+  color: #2f61ad;
+}
+
+.container-pago input,
+.container-pago textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 40%;
+}
+
+.container-pago select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;  
+}
+
+.btn-pagar {
+  padding: 12px;
+  background: #0d47a1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-pagar:hover { background: #08306b; }
+
+/* Footer */
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+footer .redes { margin-top: 10px; }
+
+footer .redes a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer .redes a:hover { text-decoration: underline; }
+
+/* Carrito flotante */
+.carrito-flotante {
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  background: #e0e0e0;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s, background 0.3s;
+  z-index: 2000;
+}
+
+.carrito-flotante img {
+  width: 35px;
+  height: 35px;
+}
+
+.carrito-flotante:hover {
+  background: #0d47a1;
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* ======== RESPONSIVE ======== */
+
+/* Tablets (pantallas medianas) */
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .search-form input {
+    width: 180px;
+  }
+
+  .producto {
+    height: auto;
+  }
+
+  .producto .texto {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .container-pago form {
+    max-width: 80%;
+    margin-left: 10%;
+  }
+}
+
+/* Celulares (pantallas pequeñas) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+  }
+
+  .title-text h1 {
+    font-size: 18px;
+  }
+
+  .title-text p {
+    font-size: 12px;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-form {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .search-form input {
+    width: 100%;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+  .productos h2 {
+    font-size: 28px;
+  }
+
+  .producto {
+    width: 90%;
+    margin: 10px auto;
+    text-align: center;
+    height: auto;
+  }
+
+  .producto img {
+    max-width: 100%;
+    float: none;
+    margin: 0 auto;
+  }
+
+  .producto .texto {
+    margin-left: 0;
+  }
+
+  .container-compra,
+  .container-resumen,
+  .container-pago form {
+    max-width: 95%;
+    margin: 10px auto;
+    padding: 15px;
+  }
+
+  .container-pago input,
+  .container-pago textarea,
+  .container-pago select {
+    width: 100%;
+  }
+
+  .btn-pagar {
+    width: 100%;
+  }
+
+  .carrito-flotante {
+    right: 10px;
+    top: auto;
+    bottom: 20px;
+    transform: none;
+  }
+}
+
+/* Pantallas muy pequeñas (menos de 480px) */
+@media (max-width: 480px) {
+  .title-text h1 {
+    font-size: 16px;
+  }
+
+  .title-text p {
+    font-size: 11px;
+  }
+
+  .productos h2 {
+    font-size: 22px;
+  }
+
+  .producto h3 {
+    font-size: 20px;
+  }
+
+  .producto p {
+    font-size: 14px;
+  }
+
+  .producto strong {
+    font-size: 18px;
+  }
+}
+

@@ -1,0 +1,289 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d47a1;
+  color: white;
+  padding: 15px 30px;
+  flex-wrap: wrap;
+  height: 120px;
+  
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  margin-right: 15px;
+  border-radius: 4%;
+}
+
+.title-text h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.title-text p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Navegación */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+/* Buscador */
+.search-form {
+  display: flex;
+  gap: 5px;
+}
+
+.search-form input {
+  padding: 5px;
+  border: none;
+  border-radius: 4px;
+  
+}
+
+.search-form button {
+  background: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 5px 8px;
+}
+
+/* ===== CONTENIDO ===== */
+.sobre-nosotros {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+ display: grid;
+  gap: 20px;
+  text-align: center;
+  width: 90%;
+  text-align: center;
+ 
+
+}
+
+.sobre-nosotros h2 {
+  color: #003366;
+  
+}
+
+.sobre-nosotros p,
+.sobre-nosotros ul {
+  font-size: 16px;
+  color: #444;
+}
+
+.cards {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 2px 3px 8px black;
+  flex-direction: row;
+  display: grid;
+  
+}
+.cards img{
+    margin-left: 40%;
+}
+
+.cards .img{
+    margin-left: 33%;
+}
+/* Listas */
+.cards ul li{
+  display: grid;
+  align-items: center;
+  gap: 20px;
+  text-decoration: none;
+}
+
+
+/* Comentarios */
+.comentarios {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 2px 3px 8px black;
+  width: 95.5%;
+}
+
+.comentarios h2 {
+  margin-bottom: 15px;
+}
+
+.comentarios form {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.comentarios input{
+    padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 40%;
+}
+.comentarios textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 40%;
+}
+
+.comentarios button {
+  background: #003366;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  
+}
+
+.comentarios button:hover {
+  background: #0055aa;
+}
+
+/* Footer */
+footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+footer .redes {
+  margin-top: 10px;
+}
+
+footer .redes a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer .redes a:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    text-align: center;
+  }
+
+  .title-text h1 {
+    font-size: 20px;
+  }
+
+  .title-text p {
+    font-size: 13px;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .cards img {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    max-width: 60%;
+  }
+
+  .comentarios input,
+  .comentarios textarea {
+    width: 70%;
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  .header {
+    padding: 10px;
+    text-align: center;
+  }
+
+  .logo {
+    height: 50px;
+    margin: 0 auto 10px;
+  }
+
+  .title-text h1 {
+    font-size: 18px;
+  }
+
+  .title-text p {
+    font-size: 12px;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .search-form {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .search-form input {
+    width: 70%;
+  }
+
+  .cards {
+    text-align: center;
+    padding: 15px;
+  }
+
+  .cards img {
+    max-width: 90%;
+    margin: 0 auto 15px;
+  }
+
+  .comentarios input,
+  .comentarios textarea {
+    width: 100%;
+  }
+}
